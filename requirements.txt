@@ -1,6 +1,6 @@
 Flask
 pandas
 numpy
-scikit-learn==X.Y.Z
+scikit-learn==1.6.1
 joblib
 gunicorn
